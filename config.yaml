@@ -6,15 +6,16 @@ schedule:
   skip_days: []
   paused: false
 speed:
-  coverage_interval_minutes: 15
-  targeted_interval_minutes: 2
+  coverage_interval_minutes: 60
+  targeted_interval_minutes: 15
   peak:
-    enabled: true
-    interval_minutes: 1
+    enabled: false
+    interval_minutes: 15
     windows:
-      - start: '17:00'
-        end: '21:00'
+    - start: '17:00'
+      end: '21:00'
   min_request_gap_seconds: 1.5
+  jitter_fraction: 0.25
 coverage:
   - name: Wright's Beach 2026
     facility_id: '706'
